@@ -30,7 +30,7 @@ build and depoly   ->
 #### gogs
 * Create webhook setting
 ```
-url: 'http://git-hook-listener.easywebhub.com/web-hook' 
+url: 'https://git-hook-listener.easywebhub.com/web-hook' 
 secret: match secret in git-hook-listener config
 ```
 
