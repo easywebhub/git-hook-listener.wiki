@@ -1,3 +1,9 @@
+### Các bước chuẩn bị cần thiết cho new website của user
+1. call setup webhook trên gogs cho repository vừa tạo của user
+![image](https://cloud.githubusercontent.com/assets/1621069/22136384/d28e7844-df06-11e6-8dc3-2b71b66c9def.png)
+2. tạo new project tren github cho user lấy repo url có user, pass
+3. add config cho repository này trong git-hook-listener 
+![image](https://cloud.githubusercontent.com/assets/1621069/22136494/7df8748c-df07-11e6-8b4b-9a26c239d231.png)
 
 ### Overview flow
 ```
