@@ -1,9 +1,24 @@
-### Các bước chuẩn bị cần thiết cho new website của user
-1. call setup webhook trên gogs cho repository vừa tạo của user
-![image](https://cloud.githubusercontent.com/assets/1621069/22136384/d28e7844-df06-11e6-8dc3-2b71b66c9def.png)
-2. tạo new project tren github cho user lấy repo url có user, pass
-3. add config cho repository này trong git-hook-listener 
-![image](https://cloud.githubusercontent.com/assets/1621069/22136494/7df8748c-df07-11e6-8b4b-9a26c239d231.png)
+### How to setup configuration for EasyWeb websites to deploy 
+> see Deployment overview, [link](https://github.com/easywebhub/tasks/wiki/Deployment-Workflow-of-EasyWeb)
+
+> `git-hook-listener` also run on `https://demo.easywebhub.com`
+
+1. Add Demo webhook Url cho repository vừa tạo, `https://demo.easywebhub.com/web-hook`, giống nhau cho tất cả repositories
+  - call setup webhook trên gogs cho repository vừa tạo của user
+  - [image](https://cloud.githubusercontent.com/assets/1621069/22136384/d28e7844-df06-11e6-8dc3-2b71b66c9def.png)
+
+2. Create new repository on github.com and point sub-domain to it
+  - using common easyweb account,  `ewh-support`, pass: đã share
+  - create sub-domain and point to this repository using Cloudflare
+
+3. add config vào trong git-hook-listener, nằm trên `demo.easywebhub.com`
+  - Manual or automatic call `API` to add config:  ~~phương bổ sung~~
+  - use github repository created on step 2, and sample config, see
+[image](https://cloud.githubusercontent.com/assets/1621069/22136494/7df8748c-df07-11e6-8b4b-9a26c239d231.png)
+
+4. Update info to `Stagging` and `Production` section of EasyWeb account
+  - Do manual by calling API (check first)
+  - automatically update
 
 ### Overview flow
 ```
